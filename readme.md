@@ -5,7 +5,7 @@ A sensible router for Expo.
 ## Why?
 
 When you have an expo app setup like the following and go via redirects `/` -> `/event/index` -> `/event/[event]` -> `/user/profile` and you try to go back, you will get thrown to `/`, because switching between routers causes the history to reset.\
-However, in this case this is not what your want, and I'd expect to go back to the previous screen, even if that screen is not in the same router.
+However, in this case this is not what you want, and I'd expect to go back to the previous screen, even if that screen is not in the same router.
 
 - DrawerRouter (`/`)
   - StackRouter (`/event`)
